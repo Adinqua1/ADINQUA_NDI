@@ -8,5 +8,7 @@ This project examines π–π (pi-pi) stacking in naphthalene diimides (NDIs), w
 
 ## Project Description
 This project performs an exploratory data analysis (EDA) on primary experimental laboratory data investigating the synthesis of Naphthalene Diimide (NDI) derivatives from 1,4,5,8-naphthalenetetracarboxylic dianhydride (NTCDA) and various primary amines. The analysis evaluates how experimental parameters—specifically amine structure/bulk and reaction temperature—impact percentage yield and $\pi$-stacking characteristics, assessing parameter space coverage, sampling resolution, and reaction condition overlaps.
-Conclusion
+Linear regression analysis and PCA analysis were done on the sets of data.
+
+##Conclusion
 Effect of Reaction Temperature and Substrate Structure on NDI YieldThe condensation of 1,4,5,8-naphthalenetetracarboxylic dianhydride (NDA) with five primary amine substrates—propylamine, hexylamine, octylamine, aniline, and phenethylamine—was evaluated across reaction temperatures ranging from 70 °C to 155 °C (Figure 1 and Figure 2). Across all substrates, isolated percentage yield exhibited a consistent positive dependence on reaction temperature,
